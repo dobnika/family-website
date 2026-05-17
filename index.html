@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Denis, Nika and Agata</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="site-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <a class="brand" href="index.html">Denis + Nika + Agata</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#family">Family</a>
+        <a href="#story">Story</a>
+        <a href="#contacts">Contacts</a>
+        <a class="nav-button" href="financial-evidence.html">Financial evidence</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="family">
+        <div class="hero-copy">
+          <p class="eyebrow">Family rental profile</p>
+          <h1 id="hero-title"></h1>
+          <p id="hero-subtitle" class="lead"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="financial-evidence.html">Financial evidence</a>
+            <a class="button secondary" href="#contacts">Contact us</a>
+          </div>
+        </div>
+        <div class="family-grid" id="family-grid" aria-label="Family members"></div>
+      </section>
+
+      <section class="story-section" id="story">
+        <div>
+          <p class="eyebrow">Who we are</p>
+          <h2 id="story-title"></h2>
+        </div>
+        <div class="story-text" id="story-text"></div>
+      </section>
+
+      <section class="details-section">
+        <article>
+          <span class="detail-label">Current city</span>
+          <strong id="current-city"></strong>
+        </article>
+        <article>
+          <span class="detail-label">Looking for</span>
+          <strong id="looking-for"></strong>
+        </article>
+        <article>
+          <span class="detail-label">Profile</span>
+          <strong id="profile-summary"></strong>
+        </article>
+      </section>
+
+      <section class="contacts-section" id="contacts">
+        <div>
+          <p class="eyebrow">Contacts</p>
+          <h2>Let us know if you need anything else from us.</h2>
+        </div>
+        <div class="contact-list" id="contact-list"></div>
+      </section>
+    </main>
+  </body>
+</html>

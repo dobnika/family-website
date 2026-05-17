@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Financial evidence</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="site-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="evidence">
+    <header class="topbar">
+      <a class="brand" href="index.html">Denis + Nika + Agata</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#family">Family</a>
+        <a href="index.html#contacts">Contacts</a>
+        <a class="nav-button" href="financial-evidence.html">Financial evidence</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="evidence-hero">
+        <p class="eyebrow">Documents</p>
+        <h1>Financial evidence</h1>
+        <p class="lead">Scans and files can be added here when they are ready.</p>
+      </section>
+
+      <section class="upload-panel">
+        <div>
+          <h2>Prepared documents</h2>
+          <p>Files listed in <code>site-data.js</code> appear below. The local upload area is for previewing files in this browser.</p>
+        </div>
+        <label class="upload-box">
+          <input id="evidence-upload" type="file" multiple accept=".pdf,image/*">
+          <span>Choose scans or PDFs</span>
+        </label>
+      </section>
+
+      <section class="evidence-list" id="evidence-list"></section>
+      <section class="preview-list" id="preview-list" aria-live="polite"></section>
+    </main>
+  </body>
+</html>
